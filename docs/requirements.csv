@@ -1,0 +1,31 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh Russian English and Turkish on every main page,high,1
+US-01,US,FR-01,As a visitor I want to read the site in Kazakh Russian English or Turkish so I can understand the content in my preferred language,high,1
+AC-01,AC,US-01,"Given the home page, When I select KK RU EN or TR, Then all visible text metadata and html lang attribute update immediately",high,1
+FR-02,FR,,Website presents KBTU education major in VTiPO and previous high school Taraz Bilim-Innovation Lyceum,high,1
+US-02,US,FR-02,As a recruiter or instructor I want to view the student's university major and school background,high,1
+AC-02,AC,US-02,"Given the education section, When I view it in any supported language, Then KBTU VTiPO and Taraz Bilim-Innovation Lyceum are clearly displayed",high,1
+FR-03,FR,,Website lists completed subjects and links to verified skills on LinkedIn,medium,1
+US-03,US,FR-03,As a visitor I want to inspect completed coursework and technical skills,medium,1
+AC-03,AC,US-03,"Given the subjects section, When I click the LinkedIn skills link, Then it opens the verified skills profile over HTTPS in a new tab",medium,1
+FR-04,FR,,Website showcases learning projects with safe public GitHub links,high,1
+US-04,US,FR-04,As an evaluator I want to inspect real software engineering projects built by the student,high,1
+AC-04,AC,US-04,"Given the projects section, When I view G1_OOP_Project and click its link, Then the public GitHub repository opens over HTTPS",high,1
+FR-05,FR,,Website presents poetry aitys horse riding and kokpar extracurricular achievements,medium,1
+US-05,US,FR-05,As a visitor I want to learn about the student's cultural hobbies and equestrian sports,medium,1
+AC-05,AC,US-05,"Given the activities section, When I switch between KK RU EN and TR, Then poetry aitys horse riding and kokpar descriptions are accurately translated",medium,1
+FR-06,FR,,Website states future study and career plans in teaching or horse and cattle agribusiness,medium,1
+US-06,US,FR-06,As a mentor I want to see the student's post-graduation career and entrepreneurial goals,medium,1
+AC-06,AC,US-06,"Given the plans section, When viewed on desktop or mobile, Then teaching and agribusiness plans are clearly readable",medium,1
+FR-07,FR,,Website provides public GitHub and LinkedIn links plus local contact form validation,high,2
+US-07,US,FR-07,As a visitor I want to validate a contact message and find safe professional links without exposing private data,high,2
+AC-07,AC,US-07,"Given the contact form, When I submit empty fields, Then a localized validation error appears; When valid, Then local confirmation appears",high,2
+FR-08,FR,,Website displays a clear privacy statement explaining data minimization,high,2
+US-08,US,FR-08,As a visitor or reviewer I want assurance that no private identifiers or sensitive records are exposed,high,2
+AC-08,AC,US-08,"Given the privacy section, When inspected, Then it explicitly confirms no addresses phone numbers or grades are published",high,2
+NFR-01,NFR,,Responsiveness: Layout adapts cleanly down to 375px mobile width without horizontal scrolling,high,1
+NFR-02,NFR,,Accessibility: Semantic landmarks skip link alt text and aria-live status announcements are present,high,2
+NFR-03,NFR,,Privacy: Zero private identifiers home address phone number grades or credentials in code or UI,high,1
+NFR-04,NFR,,Security: All hosted pages and external links use HTTPS with rel=noopener noreferrer,high,2
+NFR-05,NFR,,Performance: Lightweight zero-dependency static assets load under 50KB total,medium,2
+NFR-06,NFR,,Maintainability: Content dictionary separated in app.js from HTML structure and CSS styling,high,1

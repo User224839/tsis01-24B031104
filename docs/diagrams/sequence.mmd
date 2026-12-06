@@ -1,0 +1,13 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as index.html (DOM)
+    participant JS as app.js (Controller)
+    participant Store as localStorage
+
+    Visitor->>UI: Click language button (e.g., data-testid="lang-kk")
+    UI->>JS: click event (lang="kk")
+    JS->>UI: Set <html lang="kk"> & toggle .active button
+    JS->>UI: Update textContent for all mapped section IDs & <title>
+    JS->>Store: setItem("tsis01_lang", "kk")
+    Store-->>JS: Saved
+    UI-->>Visitor: Render complete Kazakh interface

@@ -1,0 +1,25 @@
+flowchart TD
+    subgraph Browser["Client Browser (Desktop & 375px Mobile)"]
+        HTML["src/index.html<br/>(Semantic Sections & data-testid hooks)"]
+        CSS["src/styles.css<br/>(Responsive Flexbox & Theme Variables)"]
+        JS["src/app.js<br/>(EN/KK/RU/TR Dictionary & Form Validator)"]
+        SVG["src/emblem.svg<br/>(Accessible Vector Emblem)"]
+        LS[("localStorage<br/>(tsis01_lang)")]
+    end
+
+    subgraph Hosting["InfinityFree HTTPS Hosting (htdocs/)"]
+        CDN["Static HTTPS Delivery"]
+    end
+
+    subgraph External["External Public Profiles (HTTPS)"]
+        GH["GitHub (User224839 & G1_OOP_Project)"]
+        LI["LinkedIn (Nurdaulet Serikbay Skills)"]
+    end
+
+    CDN --> HTML
+    HTML --> CSS
+    HTML --> JS
+    HTML --> SVG
+    JS <--> LS
+    HTML -.->|rel=noopener noreferrer| GH
+    HTML -.->|rel=noopener noreferrer| LI
