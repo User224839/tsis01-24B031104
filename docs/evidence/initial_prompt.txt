@@ -1,0 +1,1 @@
+Build an original trilingual (Kazakh, Russian, English) plus Turkish responsive personal portfolio website for KBTU Software Engineering TSIS #01 presenting my education (KBTU, VTiПО, Taraz Bilim-Innovation Lyceum), completed subjects, G1_OOP_Project, poetry/aitys/kokpar activities, future plans, and safe public links without exposing private data.
