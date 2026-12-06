@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Nurdaulet Serikbay | KBTU Portfolio</title>
+  <meta name="description" id="page-desc" content="Personal portfolio of Nurdaulet Serikbay — KBTU student, programmer, poet, and equestrian." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" id="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#intro" class="brand" id="brand-name">Nurdaulet Serikbay</a>
+      <nav aria-label="Primary navigation" class="nav-links">
+        <a href="#education" id="nav-education">Education</a>
+        <a href="#subjects" id="nav-subjects">Subjects</a>
+        <a href="#projects" id="nav-projects">Projects</a>
+        <a href="#activities" id="nav-activities">Activities</a>
+        <a href="#plans" id="nav-plans">Plans</a>
+        <a href="#contact" id="nav-contact">Contact</a>
+      </nav>
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn active" data-lang="en" data-testid="lang-en">EN</button>
+        <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk">ҚАЗ</button>
+        <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru">РУС</button>
+        <button type="button" class="lang-btn" data-lang="tr" data-testid="lang-tr">TR</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="intro" data-section="intro" class="hero">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" id="hero-eyebrow">Kazakh-British Technical University (KBTU)</p>
+          <h1 id="hero-title">Software &amp; Hardware Engineer, Poet &amp; Equestrian</h1>
+          <p class="lead" id="hero-intro">
+            Poet, writer, bard (shayir), horseman (atbegi), programmer, and sal-seri blending traditional Kazakh culture with modern software and hardware engineering.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary" id="cta-primary">Explore Work</a>
+            <a href="#contact" class="btn secondary" id="cta-secondary">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-badge" aria-hidden="false">
+          <img src="emblem.svg" alt="Geometric emblem representing code brackets and Kazakh nomadic heritage" width="140" height="140" />
+        </div>
+      </div>
+    </section>
+
+    <section id="education" data-section="education" class="card">
+      <h2 id="about-heading">Education &amp; Background</h2>
+      <ul class="info-list">
+        <li><strong id="label-uni">University:</strong> <span id="val-uni">Kazakh-British Technical University (KBTU)</span></li>
+        <li><strong id="label-major">Major:</strong> <span id="val-major">Software &amp; Hardware Engineering (ВТиПО)</span></li>
+        <li><strong id="label-school">Previous High School:</strong> <span id="val-school">Taraz Bilim-Innovation Lyceum</span></li>
+      </ul>
+    </section>
+
+    <section id="subjects" data-section="subjects" class="card">
+      <h2 id="subj-heading">Completed Subjects &amp; Verified Skills</h2>
+      <p id="subj-desc">Software Engineering, Object-Oriented Programming, Operating Systems &amp; System Programming, Algorithms &amp; Data Structures, and Hardware Fundamentals.</p>
+      <p>
+        <a href="https://www.linkedin.com/in/nurdaulet-serikbay-17bb94355/details/skills/" target="_blank" rel="noopener noreferrer" id="subj-link">
+          View Completed Courses &amp; Skills on LinkedIn →
+        </a>
+      </p>
+    </section>
+
+    <section id="projects" data-section="projects" class="card">
+      <h2 id="proj-heading">Projects &amp; Engineering Evidence</h2>
+      <article class="subcard">
+        <h3 id="proj-title">G1_OOP_Project — University Group Web Application</h3>
+        <p id="proj-desc">A collaborative university web application built for Object-Oriented Programming, designed to organize student group workflows and academic collaboration.</p>
+        <p>
+          <a href="https://github.com/kkkhanbin/G1_OOP_Project" target="_blank" rel="noopener noreferrer" id="proj-link">
+            View Repository on GitHub →
+          </a>
+        </p>
+      </article>
+    </section>
+
+    <section id="activities" data-section="activities" class="card">
+      <h2 id="act-heading">Interests, Achievements &amp; Extracurriculars</h2>
+      <p id="act-desc">Writing poetry and prose, participating in traditional Kazakh aitys (improvised oral poetry), horse riding (atbegi), and competing in kokpar.</p>
+    </section>
+
+    <section id="plans" data-section="plans" class="card">
+      <h2 id="plan-heading">Future Study &amp; Career Plans</h2>
+      <p id="plan-desc">Considering a path in education as a university or school teacher, or building an agribusiness venture focused on horse and cattle farming.</p>
+    </section>
+
+    <section id="contact" data-section="contact" class="card">
+      <h2 id="contact-heading">Contact</h2>
+      <p id="contact-text">Connect via my public GitHub and LinkedIn profiles below without exposing personal phone numbers or home addresses.</p>
+      <div class="links-row">
+        <a href="https://github.com/User224839" target="_blank" rel="noopener noreferrer" id="link-github">GitHub (@User224839)</a>
+        <a href="https://www.linkedin.com/in/nurdaulet-serikbay-17bb94355/" target="_blank" rel="noopener noreferrer" id="link-linkedin">LinkedIn (Nurdaulet Serikbay)</a>
+      </div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label for="sender-name" id="form-name-label">Your Name</label>
+        <input id="sender-name" name="name" type="text" required />
+
+        <label for="sender-msg" id="form-msg-label">Message</label>
+        <textarea id="sender-msg" name="message" rows="3" required></textarea>
+
+        <button type="submit" class="btn primary" id="form-submit">Validate Message</button>
+        <p id="form-status" class="status-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="privacy" data-section="privacy" class="card">
+      <h2 id="privacy-heading">Privacy Statement</h2>
+      <p class="privacy-note" id="privacy-note">
+        Privacy Notice: Only intentionally published academic and project information is displayed here. No private identifiers, home addresses, grades, or phone numbers are published, and no personal form input is transmitted to third-party servers.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-text">Nurdaulet Serikbay — TSIS #01 Personal Website (EN / ҚАЗ / РУС / TR).</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
