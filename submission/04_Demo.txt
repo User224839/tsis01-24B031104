@@ -1,0 +1,4 @@
+URL: https://serikbaynurdaulet.free.nf/?i=1#top
+Commit: v1.0
+Test credentials: not required
+Known limitations: Contact form validates input locally in the browser without backend email transmission to protect privacy; static InfinityFree hosting has no database or automated CI/CD pipeline.

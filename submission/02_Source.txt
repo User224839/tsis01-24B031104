@@ -1,0 +1,3 @@
+GitHub Repository URL: https://github.com/User224839/tsis01-24B031104
+Release Tag: v1.0
+Vibe Coding Platform: Gemini (https://gemini.google.com)
